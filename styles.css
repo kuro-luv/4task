@@ -1,0 +1,182 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  border: none;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a, a:link, a:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+aside, nav, footer, header, section, main {
+  display: block;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+ul, ul li {
+  list-style: none;
+}
+
+img {
+  vertical-align: top;
+}
+
+img, svg {
+  max-width: 100%;
+  height: auto;
+}
+
+address {
+  font-style: normal;
+}
+
+input, textarea, button, select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  background-color: transparent;
+}
+
+input::-ms-clear {
+  display: none;
+}
+
+button, input[type=submit] {
+  display: inline-block;
+  box-shadow: none;
+  background-color: transparent;
+  background: none;
+  cursor: pointer;
+}
+
+input:focus, input:active,
+button:focus, button:active {
+  outline: none;
+}
+
+button::-moz-focus-inner {
+  padding: 0;
+  border: 0;
+}
+
+label {
+  cursor: pointer;
+}
+
+legend {
+  display: block;
+}
+
+input[type=file] {
+  max-width: 100%;
+}
+
+body {
+  font-family: "roboto regular", sans-serif;
+}
+
+h1 {
+  display: flex;
+  justify-content: center;
+  font-size: 4rem;
+}
+
+.header__qq {
+  display: flex;
+  justify-content: center;
+  font-size: 2rem;
+}
+
+.wrapper {
+  display: flex;
+  margin-right: auto;
+  margin-left: auto;
+  margin-top: 62px;
+  height: 61px;
+  width: 500px;
+}
+
+#autocomplete {
+  width: 100%;
+  border: solid 1px black;
+  color: black;
+  font-weight: 400;
+  font-size: 48px;
+  padding-left: 13px;
+}
+
+#autocompleteResult {
+  margin-right: auto;
+  margin-left: auto;
+  width: 500px;
+  border: 1px solid black;
+  border-top: none;
+  background-color: #E3E3E3;
+  display: none;
+}
+
+#reposList {
+  width: 500px;
+  margin-top: 44px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.repo-option {
+  padding: 10px 13px;
+  font-size: 24px;
+  cursor: pointer;
+  border-bottom: 1px solid black;
+}
+
+.repo-card {
+  display: flex;
+  padding: 15px;
+  border: 1px solid black;
+  background: white;
+}
+
+.repo-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.delete-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  width: 67px;
+  color: red;
+  font-size: 32px;
+  border: 1px solid red;
+  border-radius: 10px;
+  cursor: pointer;
+  background: white;
+}
+.delete-btn:hover {
+  background: red;
+  color: white;
+}
+
+@font-face {
+  font-family: "roboto regular";
+}
+
+/*# sourceMappingURL=styles.css.map */

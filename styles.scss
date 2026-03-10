@@ -1,0 +1,94 @@
+@import "reset.scss";
+
+body {
+  font-family: "roboto regular", sans-serif;
+}
+
+h1 {
+  display: flex;
+  justify-content: center;
+  font-size: 4rem;
+}
+
+.header__qq {
+  display: flex;
+  justify-content: center;
+  font-size: 2rem;
+}
+
+.wrapper {
+  display: flex;
+  margin-right: auto;
+  margin-left: auto;
+  margin-top: 62px;
+  height: 61px;
+  width: 500px;
+}
+
+#autocomplete {
+  width: 100%;
+  border: solid 1px black;
+  color: black;
+  font-weight: 400;
+  font-size: 48px;
+  padding-left: 13px;
+}
+
+#autocompleteResult {
+  margin-right: auto;
+  margin-left: auto;
+  width: 500px;
+  border: 1px solid black;
+  border-top: none;
+  background-color: #E3E3E3;
+  display: none;
+}
+
+#reposList {
+  width: 500px;
+  margin-top: 44px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.repo-option {
+  padding: 10px 13px;
+  font-size: 24px;
+  cursor: pointer;
+  border-bottom: 1px solid black;
+}
+
+.repo-card {
+  display: flex;
+  padding: 15px;
+  border: 1px solid black;
+  background: white;
+}
+
+.repo-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.delete-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  width: 67px;
+  color: red;
+  font-size: 32px;
+  border: 1px solid red;
+  border-radius: 10px;
+  cursor: pointer;
+  background: white;
+  &:hover {
+    background: red;
+    color: white;
+  }
+}
+
+@font-face {
+  font-family: "roboto regular";
+}
